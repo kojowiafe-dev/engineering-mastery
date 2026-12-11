@@ -7,6 +7,7 @@ Data engineering builds the reliable arteries that move, clean, model, and serve
 1. [Data Modeling & Storage](./data-modeling-and-storage.md) — OLTP vs OLAP, dimensional modeling, Medallion architecture, and open table formats.
 2. [Pipelines & Orchestration](./pipelines-and-orchestration.md) — Idempotency, incremental loads, backfills, dbt, orchestration, and streaming basics.
 3. [Data Quality & Observability](./data-quality-and-observability.md) — Data contracts, automated tests, freshness/volume monitors, and lineage.
+4. [Modern Data Engineering Techniques](./modern-data-patterns.md) — Log-based CDC, zero-copy Iceberg branching, DuckDB/Polars single-node scale, semantic layers, and multimodal AI data pipelines.
 
 ## Core Mental Model of a Modern Data Platform
 

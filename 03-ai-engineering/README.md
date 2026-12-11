@@ -5,8 +5,9 @@ AI Engineering is **software engineering + data engineering + statistical evalua
 ## Guides in This Section
 
 1. [LLM & Agent Patterns](./llm-and-agent-patterns.md) — Context engineering, structured outputs, production RAG, bounded agents, and guardrails.
-2. [Evaluations & Reliability](./evaluations-and-reliability.md) — Eval-driven development, golden datasets, hallucination mitigation, and latency/cost optimization.
-3. [MLOps & Deployment](./mlops-and-deployment.md) — Choosing classical ML vs prompting vs RAG vs fine-tuning, tracing, versioning, and production serving.
+2. [Embedding AI Into Infrastructure & Data Pipelines](./embedding-ai-in-infrastructure-and-pipelines.md) — Unstructured-to-structured ETL, AI gateways, event-driven vector sync, AIOps triage, and hybrid edge/cloud inference.
+3. [Evaluations & Reliability](./evaluations-and-reliability.md) — Eval-driven development, golden datasets, hallucination mitigation, and latency/cost optimization.
+4. [MLOps & Deployment](./mlops-and-deployment.md) — Choosing classical ML vs prompting vs RAG vs fine-tuning, tracing, versioning, and production serving.
 
 ## Core Principles of Production AI
 
